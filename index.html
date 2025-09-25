@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Porfolio - Manasi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+
+<body>
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="img/manasi_logo.png" class="logo">
+        <ul id="sidemenu">
+          <li> <a href="#header">Home</a></li>
+          <li> <a href="#about">About</a></li>
+          <li> <a href="#portfolio">Projects</a></li>
+          <li> <a href="#Certificate">Certificates</a></li>
+          <li> <a href="#contact">Contact</a></li>
+          <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Java Full Stack Developer</p>
+        <h1>Hi, I'm <span>Manasi</span><br>From India</h1>
+
+      </div>
+    </div>
+  </div>
+  <!-------------About----------------------------->
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="img/a.jpg">
+
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1><br>
+          <p>Hello! I'm Manasi Patil, a dedicated Computer Science Engineer with a passion for Web Development.I thrive
+            on turning ideas
+            into impactful designs. My goal is to blend creativity with functionality, delivering exceptional
+            results for every project. Let's connect and explore new possibilities together!</p><br>
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+            <p class="tab-links" onclick="opentab('experience')">Experience</p>
+            <p class="tab-links" onclick="opentab('education')">Education</p>
+          </div>
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span> HTML</span><br></li>
+               <li><span> CSS </span><!--<br>Bootstrap, Tailwind</li> -->
+              <li><span> JavaScript</span><br></li>
+               <li><span> React Js</span><br>React Libraries </li> 
+              <li><span> Java </span><br>Core Java, JDBC,Servlet, JSP, Hibernate, Spring, SpringBoot</li>
+              <li><span> SQL</span><br>MySQL</li>
+
+            </ul>
+          </div>
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span> current</span><br>Java Full Stack  - The Kiran Academy</li>
+              <li><span> 2024</span><br>Java Development  - Symbiosis Insitute </li>
+              <li><span> 2024</span><br>JavaScript  - i-Soft Solution</li>
+              <li><span> 2023</span><br>HTML CSS  - i-Soft Solution</li>
+            
+            </ul>
+          </div>
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span> 2025</span><br>B.Tech from A.G.C.E. Satara </li>
+              <li><span> 2022</span><br>Diploma from K.B.P. Polytechnic, Satara </li>
+              <li><span> 2019</span><br>SSC from SBKV School, Tasgaon</li>
+            </ul>
+          </div>
+          <div>
+          </div>
+
+        </div>
+      </div> <br><br>
+      <!-------------------------Portfolio------------------------------>
+      <div id="portfolio">
+        <div class="container">
+          <h1 class="sub-title">My Work</h1>
+          <div class="work-list">
+            <div class="work">
+              <img src="img/edutrack.jpg">
+              <div class="layer">
+                <h3>EduTrack</h3>
+                <p>DDeveloped a Spring Boot–based attendance management system with Hibernate for ORM, RESTful APIs for attendance operations,
+                   and layered architecture (Controller–Service–DAO–Entity). Implemented user authentication, role-based access (admin/faculty), 
+                   and CRUD operations for attendance tracking with clean DTO/entity separation.
+ </p>
+                <a href="https://github.com/manasipatil17/SpringBoot-Practice/tree/cf0b499dd9a57429f38ffc511c2ce3df5b0a3717/eduTrack"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="work">
+              <img src="img/studentFb.png">
+              <div class="layer">
+                <h3>EduView</h3>
+                <p>Designed a web-based Student Feedback Portal enabling students to submit feedback with timestamps and profile photos.
+                   Developed a faculty dashboard to view detailed feedback history, improving transparency and communication between students
+                    and staff.    </p>
+                        <a href="https://github.com/manasipatil17/JDBC_JRE_SERVLET/tree/65b87c0b09758f8b10ec32919fd92859d9eae109/Project_StudentFeedbackSystem"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+
+
+            </div>
+                 <div class="work">
+              <img src="img/employeeProject.png">
+              <div class="layer">
+                <h3>Employee Management System</h3>
+                <p>
+                  CRUD-based employee management with structured packages. Used database connections safely with JDBC and handled errors properly to make 
+                  sure the system runs smoothly without crashing.
+
+                </p>
+                <a href="https://github.com/manasipatil17/JDBC_PROJECTS/tree/d11a56ef4987a1f1737152677c5e1bdeb9a6d159/JDBCMaven_Employee"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+
+            </div>
+
+          
+            <span id="dots"></span>
+            <div id="more" style="display: none; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); grid-gap: 40px;">              
+  <div class="work">
+    <img src="img/weather.png">
+    <div class="layer">
+      <h3>Weather App</h3>
+      <p>Developed a Weather app that allows users to check real-time weather information for any location using an external weather API. The app provides
+                  dynamic weather updates, including temperature, humidity and forecast data, offering an interactive and responsive user interface.
+                </p>
+      <a href="https://github.com/manasipatil17/Weather-App/tree/8ac7b343c0545431f50d5a765862ca44e269720c/src"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+  <div class="work">
+    <img src="img/jokes.png">
+    <div class="layer">
+      <h3>Random Jokes App</h3>
+      <p>Developed a Random Joke Generator web application that fetches and displays random jokes from API, providing users with a fun and engaging 
+                  experience. The applition is built using ReactJS for the frontend, with a focus on responsiveness, dynamic content and an intuitive user interface.</p>
+      <a href="https://github.com/manasipatil17/Joke-Application/tree/75a2b58bb6e9fc909da048a98be2e8dfe9466326/src"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+  <!-- <div class="work">
+    <img src="img/jokes.png">
+    <div class="layer">
+      <h3>Pet App</h3>
+      <p>Lorem ipsum dolor sit amet...</p>
+      <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div> -->
+</div>
+
+
+          </div>
+<a href="#" class="btn" onclick="toggleProjects()" id="view-more-btn">Read More</a>
+        </div>
+      </div>
+
+
+      <!--------------------------Cerificates----------------------------->
+      <div id="Certificate">
+        <div class="container">
+          <h1 class="sub-title">My Cetificates</h1><br><br>
+          <!-- Slideshow container -->
+          <div class="slideshow-container">
+
+            <!-- Full-width images with number and caption text -->
+            <div class="mySlides fade">
+              <div class="numbertext">1 / 10</div>
+              <img src="img/c1.png" style="width:100%; height:500px">
+              <div class="text">Caption Text</div>
+            </div>
+
+            <div class="mySlides fade">
+              <div class="numbertext">2 / 10</div>
+              <img src="img/c2.png" style="width:100%; height:500px">
+              <div class="text">Caption Two</div>
+            </div>
+
+            <div class="mySlides fade">
+              <div class="numbertext">3 / 10</div>
+              <img src="img/c3.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">4 / 10</div>
+              <img src="img/c4.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">5 / 10</div>
+              <img src="img/c5.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">6 / 10</div>
+              <img src="img/c6.jpeg" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">7 / 10</div>
+              <img src="img/c7.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">8 / 10</div>
+              <img src="img/c8.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">9 / 10</div>
+              <img src="img/c9.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+            <div class="mySlides fade">
+              <div class="numbertext">10 / 10</div>
+              <img src="img/c9.png" style="width:100%; height:500px">
+              <div class="text">Caption Three</div>
+            </div>
+
+            <!-- Next and previous buttons -->
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+          </div>
+          <br>
+
+          <!-- The dots/circles -->
+          <div style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+          </div>
+        </div>
+      </div><br><br>
+      <!----------------contact------------------------------>
+      <div id="contact">
+        <div class="container">
+          <div class="row">
+            <div class="contact-left">
+              <h1 class="sub-title">Contact Me</h1>
+              <p><i class="fa-solid fa-paper-plane"></i> manasipatil17052004@gmail.com</p>
+              <p><i class="fa-solid fa-phone"></i> 8600378253</p>
+              <div class="social-icons">
+                <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                <a href=""><i class="fa-brands fa-github"></i></a>
+              </div>
+              <a href="img/Manasi_Patil_8600378253 (5).pdf" download class="btn btn2">Download CV</a>
+            </div>
+
+            <div class="contact-right">
+              <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                <button type="submit" class="btn btn3">Submit</button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+        <div class="copyright">
+          <p>Copyright <i class="fa-regular fa-copyright"></i> Manasi. Made with <i class="fa-solid fa-heart"></i> by
+            Easy Tutorials</p>
+        </div>
+      </div>
+      <!-----------------------js---------------------------->
+      <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname) {
+          for (tablink of tablinks) {
+            tablink.classList.remove("active-link");
+          }
+          for (tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+          }
+          event.currentTarget.classList.add("active-link");
+          document.getElementById(tabname).classList.add("active-tab");
+        }
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu() {
+          sidemenu.style.right = "0";
+        }
+        function closemenu() {
+          sidemenu.style.right = "-200px";
+        } 
+
+// Initialize the page with additional projects hidden
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById("more").style.display = "none";
+});
+
+function toggleProjects() {
+  const moreProjects = document.getElementById("more");
+  const viewMoreBtn = document.getElementById("view-more-btn");
+  
+  if (moreProjects.style.display === "none") {
+    // Show additional projects
+    moreProjects.style.display = "grid";
+    viewMoreBtn.textContent = "Read Less";
+  } else {
+    // Hide additional projects
+    moreProjects.style.display = "none";
+    viewMoreBtn.textContent = "Read More";
+  }
+}
+
+
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        // Next/previous controls
+        function plusSlides(n) {
+          showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+          showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          if (n > slides.length) { slideIndex = 1 }
+          if (n < 1) { slideIndex = slides.length }
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+        }
+        //let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          slides[slideIndex - 1].style.display = "block";
+          setTimeout(showSlides, 5000); // Change image every 2 seconds
+        }
+      </script>
+
+      <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzlg-zlqzusxqKfN8_Y8tArAbmKMh9oogT08MBqp7QB_-8I2LsriZV96b1m-Mj02Ro1yQ/exec';
+        const form = document.forms['submit-to-google-sheet']; // Ensure this matches the form name attribute
+      
+        form.addEventListener('submit', e => {
+          e.preventDefault(); // Prevent default form submission behavior
+      
+          // Use fetch API to submit form data to Google Apps Script
+          fetch(scriptURL, {
+            method: 'POST',
+            body: new FormData(form) // Form data is sent as a POST request
+          })
+          .then(response => {
+            console.log('Success!', response);
+            // Optionally clear form or show success message here
+            alert("Form submitted successfully!");
+            form.reset(); // Reset form after submission (optional)
+          })
+          .catch(error => {
+            console.error('Error!', error.message);
+            alert("There was an error submitting the form. Please try again later.");
+          });
+        });
+      </script>
+</body>
+
+</html>
